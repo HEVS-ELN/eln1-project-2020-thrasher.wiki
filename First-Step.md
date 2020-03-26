@@ -6,5 +6,5 @@ Mesures
 
 Probe : 
 H(s) = (Rpr//Xcpr) / (R1+(Rpr//Xcpr))
-     = Rpr / (Rpr*(R1*XcprS+1) + R1)
+     = Rpr / (Rpr*(R1*Cpr*S+1) + R1)
 
