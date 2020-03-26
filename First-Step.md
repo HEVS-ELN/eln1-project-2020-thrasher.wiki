@@ -10,3 +10,4 @@ Probe :
      = Rpr/(Rpr+R1) * 1/(1+S*C*R1*Rpr/(Rpr+R1))
 * A = Rpr/(Rpr+R1) * 1/sqrt[1+(w*C*R1*Rpr/(Rpr+R1))^2]
 * Arg(H) = arctan(-wC*Rpr*R1/(Rpr+R1))
+* Rpr = -R1*tan(Arg(H)) / (wcR1+tan(Arg(H)))
