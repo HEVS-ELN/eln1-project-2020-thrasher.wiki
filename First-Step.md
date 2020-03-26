@@ -5,8 +5,8 @@ Simulations LTSpice.
 Mesures
 
 Probe : 
-H(s) = (Rpr//Xcpr) / (R1+(Rpr//Xcpr))
+* H(s) = (Rpr//Xcpr) / (R1+(Rpr//Xcpr))
      = Rpr / (Rpr*(R1*Cpr*S+1) + R1)
      = Rpr/(Rpr+R1) * 1/(1+S*C*R1*Rpr/(Rpr+R1))
-A = Rpr/(Rpr+R1) * 1/sqrt[1+(w*C*R1*Rpr/(Rpr+R1))^2]
-Arg(H) = arctan(-wC*Rpr*R1/(Rpr+R1))
+* A = Rpr/(Rpr+R1) * 1/sqrt[1+(w*C*R1*Rpr/(Rpr+R1))^2]
+* Arg(H) = arctan(-wC*Rpr*R1/(Rpr+R1))
