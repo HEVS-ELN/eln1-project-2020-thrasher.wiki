@@ -16,7 +16,7 @@ Probe :
 
 [H]: https://chart.apis.google.com/chart?cht=tx&chl=H(s)=\frac{Rpr//Xcpr}{R_1%2BRpr//Xcpr}=\frac{Rpr}{Rpr*(R_1*Cpr*s%2B+1)%2BR_1}=\frac{Rpr}{Rpr%2BR_1}*\frac{1}{1%2B{\frac{s*C*R_1*Rpr}{Rpr%2BR_1}}}
 
-[A]: https://chart.apis.google.com/chart?cht=tx&chl=A=\frac{Rpr}{Rpr%2BR1}*\frac{1}{\sqrt{1%2B\frac{w*Cpr*R_1*Rpr}{Rpr%2BR_1}^2}}=\frac{Rpr}{Rpr%2BR_1}*\frac{1}{\sqrt{1%2Btan^2(\varphi)}} 
+[A]: https://chart.apis.google.com/chart?cht=tx&chl=A=\frac{Rpr}{Rpr%2BR1}*\frac{1}{\sqrt{1%2B(\frac{w*Cpr*R_1*Rpr}{Rpr%2BR_1})^2}}=\frac{Rpr}{Rpr%2BR_1}*\frac{1}{\sqrt{1%2Btan^2(\varphi)}} 
 
 [Arg]: https://chart.apis.google.com/chart?cht=tx&chl=Arg(H)=\varphi=arctan(-\frac{w*Cpr*Rpr*R_1}{Rpr%2BR_1})
 
