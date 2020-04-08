@@ -6,8 +6,8 @@ Mesures
 
 Probe : 
 
-![f1]
-             ![f2]
+* ![f1]
+  ![f2]
 * H(s) = (Rpr//Xcpr) / (R1+(Rpr//Xcpr))
      = Rpr / (Rpr*(R1*Cpr*S+1) + R1)
      = Rpr/(Rpr+R1) * 1/(1+S*C*R1*Rpr/(Rpr+R1))
@@ -16,4 +16,4 @@ Probe :
 * Rpr = -R1*tan(Arg(H)) / (wcR1+tan(Arg(H)))
 
 [f1]: https://chart.apis.google.com/chart?cht=tx&chl=H(s)=\frac{(Rpr//Xcpr)}{R1+(Rpr//Xcpr)}
-[f2]: https://chart.apis.google.com/chart?cht=tx&chl=\frac{Rpr}{Rpr*(R1*Cpr*S+1) + R1}
+[f2]: https://chart.apis.google.com/chart?cht=tx&chl=H(s)=\frac{Rpr}{Rpr*(R1*Cpr*S+1) + R1}
