@@ -7,6 +7,7 @@ Mesures
 Probe : 
 
 ![f1]
+             ![f2]
 * H(s) = (Rpr//Xcpr) / (R1+(Rpr//Xcpr))
      = Rpr / (Rpr*(R1*Cpr*S+1) + R1)
      = Rpr/(Rpr+R1) * 1/(1+S*C*R1*Rpr/(Rpr+R1))
