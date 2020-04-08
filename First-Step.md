@@ -19,5 +19,5 @@ Probe :
 
 [H1]: https://chart.apis.google.com/chart?cht=tx&chl=H(s)=\frac{(Rpr//Xcpr)}{R1+(Rpr//Xcpr)}
 [H2]: https://chart.apis.google.com/chart?cht=tx&chl=H(s)=\frac{Rpr}{Rpr*(R1*Cpr*S+1)+R1}
-[H3]: https://chart.apis.google.com/chart?cht=tx&chl=H(s)=\frac{Rpr}{(Rpr+R1)}*\frac{1}{1_+_{\frac{S*C*R1*Rpr}{Rpr+R1}}}
+[H3]: https://chart.apis.google.com/chart?cht=tx&chl=H(s)=\frac{Rpr}{(Rpr+R1)}*\frac{1}{1\+{\frac{S*C*R1*Rpr}{Rpr+R1}}}
 [A1]: https://chart.apis.google.com/chart?cht=tx&chl=A=\frac{Rpr}{Rpr+R1}*\frac{1}{\sqrt{1+\frac{w*C*R1*Rpr}{(Rpr+R1)^2}}}=\frac{Rpr}{Rpr+R1}*\frac{1}{\sqrt{1+(tan(phi)^2}} 
