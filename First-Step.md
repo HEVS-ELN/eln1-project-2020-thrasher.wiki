@@ -15,6 +15,9 @@ Probe :
 ![Arg]
 
 
+![K]
+
+
 
 ![R]
 
@@ -28,7 +31,9 @@ Probe :
 
 [Arg]: https://chart.apis.google.com/chart?cht=tx&chl=Arg(H)=\varphi=arctan(-\frac{\omega*Cpr*Rpr*R_1}{Rpr%2BR_1})
 
-[R]: https://chart.apis.google.com/chart?cht=tx&chl=Rpr=-\frac{R_1*tan(\varphi)}{\omega*Cpr*R_1%2Btan(\varphi)}
+[K]: https://chart.apis.google.com/chart?cht=tx&chl=K=R1//Rpr=A*\sqrt{tan^2(\varphi)%2B1}
+
+[R]: https://chart.apis.google.com/chart?cht=tx&chl=Rpr=\frac{R_1*K}{1-K}
 
 [C]: https://chart.apis.google.com/chart?cht=tx&chl=Cpr=-\frac{atan(\varphi)*(R_1%2BRpr)}{R_1*Rpr*\omega}
 
