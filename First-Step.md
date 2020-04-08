@@ -5,6 +5,7 @@ Simulations LTSpice.
 Mesures
 
 Probe : 
+
 ![f1]
 * H(s) = (Rpr//Xcpr) / (R1+(Rpr//Xcpr))
      = Rpr / (Rpr*(R1*Cpr*S+1) + R1)
