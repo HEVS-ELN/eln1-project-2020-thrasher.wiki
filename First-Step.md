@@ -6,9 +6,11 @@ Mesures
 
 Probe : 
 
-* ![H1]
+* 
+  ![H1]
 
-* ![A1]
+* 
+  ![A1]
 
 * Arg(H) = arctan(-wC*Rpr*R1/(Rpr+R1))
 * Rpr = -R1*tan(Arg(H)) / (wcR1+tan(Arg(H)))
