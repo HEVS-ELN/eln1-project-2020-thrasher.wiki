@@ -14,4 +14,4 @@ Probe :
 * Arg(H) = arctan(-wC*Rpr*R1/(Rpr+R1))
 * Rpr = -R1*tan(Arg(H)) / (wcR1+tan(Arg(H)))
 
-[f1]: https://chart.apis.google.com/chart?cht=tx&chl=H(s)=\frac{(Rpr//Xcpr)}{R1+(Rpr//Xcpr)}
+[f1]: https://chart.apis.google.com/chart?cht=tx&chl=H(s)=\frac{(Rpr//Xcpr)}{R1+(Rpr//Xcpr)}=\frac{Rpr}{Rpr*(R1*Cpr*S+1) + R1}
