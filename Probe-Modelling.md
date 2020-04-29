@@ -1,8 +1,3 @@
-ToDo :
-
-ploter le schéma du filtre dans MATHLAB. 
-Simulations LTSpice.
-Mesures
 
 Probe : 
 
