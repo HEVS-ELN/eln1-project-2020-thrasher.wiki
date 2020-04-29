@@ -38,3 +38,7 @@ Nous avons donc simuler
 
 Nous avons donc mesuré plusieurs valeurs pour Rpr et Cpr :
 ![RprCprValues](https://user-images.githubusercontent.com/54271069/80590212-ce699f00-8a1b-11ea-87ac-d39daf81ab38.PNG)
+
+
+
+![RprCprGraph](https://user-images.githubusercontent.com/54271069/80590655-93b43680-8a1c-11ea-97da-4dcfdeb86eb7.PNG)
