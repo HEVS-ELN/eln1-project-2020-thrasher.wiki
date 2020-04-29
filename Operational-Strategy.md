@@ -1,0 +1,1 @@
+1 mesure par 30 min 
