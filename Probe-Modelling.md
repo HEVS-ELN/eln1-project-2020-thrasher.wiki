@@ -21,7 +21,6 @@ Probe :
 ![C]
 
 
-Nous avons donc simuler 
 
 [H]: https://chart.apis.google.com/chart?cht=tx&chl=H(s)=\frac{Rpr//Xcpr}{R_1%2BRpr//Xcpr}=\frac{Rpr}{Rpr*(R_1*Cpr*s%2B+1)%2BR_1}=\frac{Rpr}{Rpr%2BR_1}*\frac{1}{1%2B{\frac{s*C*R_1*Rpr}{Rpr%2BR_1}}}
 
@@ -40,5 +39,5 @@ Nous avons donc mesuré plusieurs valeurs pour Rpr et Cpr :
 ![RprCprValues](https://user-images.githubusercontent.com/54271069/80590212-ce699f00-8a1b-11ea-87ac-d39daf81ab38.PNG)
 
 
-
+Avec les différentes valeurs mesurées, nous avons tracé les graphes sur matlab:
 ![RprCprGraph](https://user-images.githubusercontent.com/54271069/80590655-93b43680-8a1c-11ea-97da-4dcfdeb86eb7.PNG)
