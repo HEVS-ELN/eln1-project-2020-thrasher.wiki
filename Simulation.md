@@ -8,6 +8,7 @@ Nous avons simulé les signaux générés pour chacun des indices d'humidité, l
 
 
 Résultats
+
 ![358k](https://user-images.githubusercontent.com/54271069/80591119-6a47da80-8a1d-11ea-801b-dcaff9d1a1a3.PNG)
 
 ![10k](https://user-images.githubusercontent.com/54271069/80591118-6a47da80-8a1d-11ea-9c08-d0a94171c183.PNG)
