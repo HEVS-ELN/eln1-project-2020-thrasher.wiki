@@ -35,9 +35,10 @@ Probe :
 [C]: https://chart.apis.google.com/chart?cht=tx&chl=Cpr=-\frac{atan(\varphi)*(R_1%2BRpr)}{R_1*Rpr*\omega}
 
 
+Grâce aux formules, nous avons pu tracer les graphes de Rpr et Cpr sur matlab:
+![RprCprGraph](https://user-images.githubusercontent.com/54271069/80590655-93b43680-8a1c-11ea-97da-4dcfdeb86eb7.PNG)
+
 Nous avons donc mesuré plusieurs valeurs pour Rpr et Cpr :
 ![RprCprValues](https://user-images.githubusercontent.com/54271069/80590212-ce699f00-8a1b-11ea-87ac-d39daf81ab38.PNG)
 
-
-Avec les différentes valeurs mesurées, nous avons tracé les graphes sur matlab:
-![RprCprGraph](https://user-images.githubusercontent.com/54271069/80590655-93b43680-8a1c-11ea-97da-4dcfdeb86eb7.PNG)
+Les simulations avec les valeurs du tableau sont dans l'onglet "Simulation"
