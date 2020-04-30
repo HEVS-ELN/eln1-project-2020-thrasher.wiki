@@ -1,4 +1,4 @@
-GPIO : 
+* GPIO : 
 Current at VSS+0.4 V, output set low, high drive, VDD>=1.7V	-> **3mA**		p.123
 Current at VDD-0.4 V, output set high, high drive, VDD≥1.7V	-> **3mA**		p.124
        
