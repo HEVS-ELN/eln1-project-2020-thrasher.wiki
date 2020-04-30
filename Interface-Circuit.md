@@ -16,16 +16,3 @@ Il a aussi fallu mettre un aplificateur suiveur entre la sonde et l'étage d'amp
 ![CaptureSortie](https://user-images.githubusercontent.com/54271069/80680701-8ef48e80-8abf-11ea-9fbe-52911ae82fa7.PNG)
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-+-0.6 CAD
