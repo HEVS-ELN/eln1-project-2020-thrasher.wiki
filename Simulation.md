@@ -30,6 +30,12 @@ Résultats
 
 
 # **Circuit Interface : **
+![SchémaInterface](https://user-images.githubusercontent.com/54271069/80678303-f22ff200-8aba-11ea-9051-91c6e3ff9144.PNG)
 
 
 
+![Capture10k](https://user-images.githubusercontent.com/54271069/80678286-ee9c6b00-8aba-11ea-9e4a-9e2d9804ff4d.PNG)
+![Capture358k](https://user-images.githubusercontent.com/54271069/80678288-ef350180-8aba-11ea-9bdd-2ab547c122aa.PNG)
+![Capture482](https://user-images.githubusercontent.com/54271069/80678290-efcd9800-8aba-11ea-81a7-1abb5c9d0c7d.PNG)
+![Capture2-8k](https://user-images.githubusercontent.com/54271069/80678293-efcd9800-8aba-11ea-87e0-dfc15bfefb3b.PNG)
+![Capture5-6k](https://user-images.githubusercontent.com/54271069/80678295-f0662e80-8aba-11ea-87b0-a2375a47c154.PNG)
