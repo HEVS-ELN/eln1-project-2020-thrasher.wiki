@@ -34,8 +34,11 @@ Probe :
 
 [C]: https://chart.apis.google.com/chart?cht=tx&chl=Cpr=-\frac{atan(\varphi)*(R_1%2BRpr)}{R_1*Rpr*\omega}
 
-Nous avons choisi : R1 = 10Kohms et f = 20 KHz
+
 Grâce aux formules, nous avons pu tracer les graphes de Rpr et Cpr sur matlab:
+
+Nous avons choisi : R1 = 10Kohms et f = 20 KHz
+
 ![RprCprGraph](https://user-images.githubusercontent.com/54271069/80590655-93b43680-8a1c-11ea-97da-4dcfdeb86eb7.PNG)
 
 Nous avons donc mesuré plusieurs valeurs pour Rpr et Cpr pour une fréquence de 20kHz:
