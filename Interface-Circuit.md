@@ -13,8 +13,7 @@ Attention, a cause du condensateur en entrée, il faut attendre 10ms pour que le
 Le convertisseur A/D réussit à lire des valeur différentielles jusqu'à +/- 0,6 V. Le signal sur la sonde est donc amplifié grâce à un amplificateur inverseur avec un gain de 2 pour avoir une plage de mesures plus grande.
 Il a aussi fallu mettre un aplificateur suiveur entre la sonde et l'étage d'amplification pour assurer que les mesures ne soient pas influencée par l'étage de gain.
 
-
-
+![CaptureSortie](https://user-images.githubusercontent.com/54271069/80680701-8ef48e80-8abf-11ea-9fbe-52911ae82fa7.PNG)
 
 
 
