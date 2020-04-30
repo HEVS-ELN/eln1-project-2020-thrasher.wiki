@@ -1,3 +1,2 @@
-1 mesure par 30 min 
-
-How do you advertise to be able to transfer the data ?
+Pour des questions de consommation, on ne peut pas prendre de mesure ni avoir un connexion bluetooth active en permanence. Nous avons choisis de réaliser 1 mesure chaque 30 minutes. Après avoir effectuer la mesure, nous enverrons une demande de connexion.  Le reste du temps, le processeur sera mis en mode sleep pour économiser le plus de courant possible.
+Les calculs de consommation se fait dans l'onglet Power Consumption
