@@ -33,9 +33,9 @@ Résultats
 ![SchémaInterface](https://user-images.githubusercontent.com/54271069/80678303-f22ff200-8aba-11ea-9051-91c6e3ff9144.PNG)
 
 
-Entrée du Circuit et mise en forme de Vin pour être utilisée par la sonde : 
-
-//Capture Op amp+ *2 
+Entrée du Circuit et mise en forme de Vin pour être utilisée par la sonde avec entrée Vin différente :
+![CaptureOPamp+](https://user-images.githubusercontent.com/54271069/80679851-ff9aab80-8abd-11ea-9682-8f7d3bd8f1d6.PNG)
+![CaptureOPamp+2](https://user-images.githubusercontent.com/54271069/80679853-00cbd880-8abe-11ea-8ada-56c21281d103.PNG)
 
 
 Sortie mise en forme pour être lue par le convertisseur A/D :
