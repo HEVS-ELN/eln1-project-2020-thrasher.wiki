@@ -13,4 +13,5 @@ Dans matlab nous avons ensuite fait une moyenne de nos mesure que l'on a stocké
 - 'Out => 0.050661, 0.023639, 0.023025, 0.015009, 0.002719'
 - 'Out => 0.071725, 0.029291, 0.021244, 0.011742, 0.002652'
 - 'Out => 0.056747, 0.030957, 0.019872, 0.013837, 0.003000'
+
 Les résultats diffèrent un peu et c'est normal, notre convertisseur ne sera pas toujours synchronisé avec notre signal et notre simulation le prend en compte
