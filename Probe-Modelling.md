@@ -43,5 +43,6 @@ Nous avons choisi : R1 = 10Kohms et f = 20 KHz
 
 Nous avons donc mesuré plusieurs valeurs pour Rpr et Cpr pour une fréquence de 20kHz:
 ![RprCprValues](https://user-images.githubusercontent.com/54271069/80590212-ce699f00-8a1b-11ea-87ac-d39daf81ab38.PNG)
+Attention, nous avons inversé les valeurs des condensateurs, la 1 va en bas et la 5 en haut
 
 Les simulations avec les valeurs du tableau sont dans l'onglet "Simulation"
