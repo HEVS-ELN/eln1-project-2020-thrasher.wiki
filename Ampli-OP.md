@@ -1,5 +1,5 @@
 De base nous avions choisis un AD8628, il fonctionnait très bien mais coutait et consommait beaucoup trop. Nous avons du en choisir un autre et nous avons trouvé le MCP6001T:
-- Paxkage: MSOP8
+- Package: MSOP8
 - GBW = 1MHz 👍 
 - SR = 600kV/s 👍 
 - Rail to rail 👍 
