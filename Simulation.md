@@ -31,25 +31,17 @@ With Scope
 
 
 # **Circuit Interface : **
-![SchémaInterface](https://user-images.githubusercontent.com/54271069/80678303-f22ff200-8aba-11ea-9051-91c6e3ff9144.PNG)
+![SchémaInterface](https://user-images.githubusercontent.com/54271069/81471681-15f9e300-91f3-11ea-86b5-bd660d53c14e.PNG)
 
 
-Entrée du Circuit et mise en forme de Vin pour être utilisée par la sonde avec entrée Vin différente :
+
+
+Entrée du Circuit et mise en forme de Vin pour être utilisée par la sonde :
 
 ![CaptureOPamp+2](https://user-images.githubusercontent.com/54271069/80679853-00cbd880-8abe-11ea-8ada-56c21281d103.PNG)
 
 
-Sortie mise en forme pour être lue par le convertisseur A/D :
+Sortie avec plusieurs indices d'humidité mise en forme pour être lue par le convertisseur A/D :
 
-
-![Capture358k](https://user-images.githubusercontent.com/54271069/80678288-ef350180-8aba-11ea-9bdd-2ab547c122aa.PNG)
-
-![Capture10k](https://user-images.githubusercontent.com/54271069/80678286-ee9c6b00-8aba-11ea-9e4a-9e2d9804ff4d.PNG)
-
-![Capture5-6k](https://user-images.githubusercontent.com/54271069/80678295-f0662e80-8aba-11ea-87b0-a2375a47c154.PNG)
-
-![Capture2-8k](https://user-images.githubusercontent.com/54271069/80678293-efcd9800-8aba-11ea-87e0-dfc15bfefb3b.PNG)
-
-![Capture482](https://user-images.githubusercontent.com/54271069/80678290-efcd9800-8aba-11ea-81a7-1abb5c9d0c7d.PNG)
-
+![Vout](https://user-images.githubusercontent.com/54271069/81471684-172b1000-91f3-11ea-854b-8ed6487ca1e9.PNG)
 
