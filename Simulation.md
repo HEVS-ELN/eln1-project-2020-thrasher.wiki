@@ -45,3 +45,4 @@ Sortie avec plusieurs indices d'humidité mise en forme pour être lue par le co
 
 ![Vout](https://user-images.githubusercontent.com/54271069/81471684-172b1000-91f3-11ea-854b-8ed6487ca1e9.PNG)
 
+On peut augmenter la valeur de R6 pour utiliser toute la plage de tension acceptée en entrée par le convertisseur (+-0.6V)
