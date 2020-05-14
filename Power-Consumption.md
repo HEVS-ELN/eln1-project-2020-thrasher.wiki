@@ -18,4 +18,4 @@ Pour calculer la consommation du bluetooth, il faut utiliser la valeur de BLE ev
 ![CaptureCourantEntree](https://user-images.githubusercontent.com/54271069/80681228-894b7880-8ac0-11ea-8518-ca1b94b9a376.PNG)
 
 
-[A]: https://chart.apis.google.com/chart?cht=tx&chl=I=\frac{BLE}{Tev}=/frac{19.97}{0.2}=99.85uA 
+[A]: https://chart.apis.google.com/chart?cht=tx&chl=I=\frac{BLE}{Tev}=\frac{19.97}{0.2}=99.85uA 
