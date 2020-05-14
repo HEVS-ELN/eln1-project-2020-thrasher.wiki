@@ -4,6 +4,8 @@ Current at VSS+0.4 V, output set low, high drive, VDD>=1.7V	-> 3mA	    p.123
 
 Current at VDD-0.4 V, output set high, high drive, VDD≥1.7V	-> 3mA	    p.124
 
+Régulateur : 1.5uA, le régulateur va consommer 24h/24
+
 ![CaptureSleep](https://user-images.githubusercontent.com/54271069/80682949-b4839700-8ac3-11ea-9e0e-4430b181f3ec.PNG)
 
 
